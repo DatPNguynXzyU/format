@@ -1,0 +1,10 @@
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\bin\Debug\BAITAPBUOI5.exe.config
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\bin\Debug\BAITAPBUOI5.exe
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\bin\Debug\BAITAPBUOI5.pdb
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.csproj.AssemblyReference.cache
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.Form1.resources
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.Properties.Resources.resources
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.csproj.GenerateResource.cache
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.exe
+C:\Users\Administrator\Source\Repos\BAITAPBUOI5\BAITAPBUOI5\obj\Debug\BAITAPBUOI5.pdb
